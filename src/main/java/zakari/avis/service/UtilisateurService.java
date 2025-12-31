@@ -38,8 +38,8 @@ public class UtilisateurService {
         Role roleUtilisateur = new Role();
         roleUtilisateur.setLibelle(TypeDeRole.UTILSATEUR);
         utilisateur.setRole(roleUtilisateur);
-         utilisateur = this.utilisateurRepository.save(utilisateur);
-         validationService.enregistrerValidation(utilisateur);
+        utilisateur = this.utilisateurRepository.save(utilisateur);
+        validationService.enregistrerValidation(utilisateur);
     }
 
     public void activation(Map<String, String> activation) {
